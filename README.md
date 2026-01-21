@@ -1,4 +1,4 @@
-# 🎬 Subtext.AI: The Performance Consultant's Brain
+# 🎬 Subtext.AI: A Specialized RAG Pipeline for Screenplay Analysis
 **An End-to-End RAG Platform for Deep Script Analysis**
 
 Subtext.AI is a sophisticated AI-driven platform that bridges the gap between static scripts and dynamic performance insights. Built for actors and directors, it enables users to upload any screenplay and engage with a custom-tuned analyst to uncover hidden subtext, character motivations, and narrative structures.
