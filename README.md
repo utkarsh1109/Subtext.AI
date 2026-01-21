@@ -62,18 +62,3 @@ This project is built on a distributed microservices architecture, emphasizing e
     npm install
     npm start
 
-
-
-   cd backend-python
-python -m venv venv
-source venv/bin/activate  # venv\Scripts\activate on Windows
-pip install -r requirements.txt
-python app.py
-
-cd backend-node
-npm install
-node server.js
-
-cd frontend
-npm install
-npm start
