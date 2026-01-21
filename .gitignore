@@ -1,0 +1,15 @@
+# Environment
+backend-python/venv/
+__pycache__/
+.env
+
+# Node modules
+backend-node/node_modules/
+frontend/node_modules/
+
+# Storage (Don't upload the actual movies/PDFs)
+scripts-storage/*
+!scripts-storage/.gitkeep
+
+# Build files
+frontend/build/
