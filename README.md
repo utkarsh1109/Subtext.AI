@@ -42,6 +42,27 @@ This project is built on a distributed microservices architecture, emphasizing e
    ```bash
    git clone [https://github.com/utkarsh1109/Subtext.AI.git](https://github.com/utkarsh1109/Subtext.AI.git)
 
+2. **Setup AI Engine (Python):**:
+   ```bash
+   cd backend-python
+   python -m venv venv
+   source venv/bin/activate  # venv\Scripts\activate on Windows
+   pip install -r requirements.txt
+   python app.py
+
+3. **Setup Orchestrator(Node)**:
+   ```bash
+    cd backend-node
+    npm install
+    node server.js
+
+4. **Launch Frontend(React)**:
+   ```bash
+    cd frontend
+    npm install
+    npm start
+
+
 
    cd backend-python
 python -m venv venv
